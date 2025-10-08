@@ -6,4 +6,13 @@ class TasksController < ApplicationController
   def show
     @tasks = Task.find(params[:id])
   end
+
+  def new
+    @tasks = Task.new
+  end
+
+  def create
+    @tasks = Task.new(params[:restaurant])
+    @tasks.save
+  end
 end
