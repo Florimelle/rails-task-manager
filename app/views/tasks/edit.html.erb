@@ -1,11 +1,23 @@
 <h1>Edit Task</h1>
 
-<%= form_with model: @restaurant do |f| %>
-  <%= f.label :name %>
-  <%= f.text_field :name %>
-  <%= f.label :address %>
-  <%= f.text_field :address %>
-  <%= f.label :rating %>
-  <%= f.number_field :rating %>
-  <%= f.submit %>
+<%= form_with model: @task do |f| %>
+  <div>
+    <%= f.label :title %><br>
+    <%= f.text_field :title %><br>
+  </div>
+
+  <div>
+    <%= f.label :details %><br>
+    <%= f.text_field :details %><br>
+  </div>
+
+  <div>
+    <%= f.label :completed %><br>
+    <%= f.check_box :completed %><br>
+  </div>
+
+  <div><br>
+    <%= f.submit "Edit this task" %><br>
+  </div>
+
 <% end %>
